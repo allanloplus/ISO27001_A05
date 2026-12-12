@@ -38,7 +38,7 @@ const s0 = {
       <div class="facet f3"${A('pop', 4, 3.7)}>${ic('alert', '#fff', 30)}<b>常見的缺失</b></div>
     </div>
     <div class="intro-row">
-      <div class="badge-name nv"${A('left', 0, 1.2)}><small>講師</small>Allan Lo<em>ISMS／PIMS 輔導顧問・驗證公司稽核員</em></div>
+      <div class="badge-name nv"${A('left', 0, 1.2)}><small>講師</small>Allan Lo<em>ISMS／PIMS 輔導顧問</em></div>
       <div class="badge-name pp"${A('left', 1)}><small>助教</small>阿拉蕾<em>AI 小助手</em></div>
     </div>
     <div class="sticker"${A('stamp', 5, 0.5)}>輔導 × 稽核<br>雙視角實戰</div>
